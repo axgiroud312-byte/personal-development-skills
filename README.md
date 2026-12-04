@@ -28,7 +28,7 @@
 
 `engineering-principles` 与 `design-quality` 可按任务自动选用。三条工程原则集中在一份技能正文，任务匹配时才读取。项目需要提示入口时，在 `AGENTS.md` 中写一行即可。
 
-`$correct` 和 `$setup-project-skills` 由用户手动调用。连同四个主入口，六个手动技能都设置了 `disable-model-invocation: true` 和 `policy.allow_implicit_invocation: false`，由支持相应配置的客户端控制调用。
+`$correct` 和 `$setup-project-skills` 由用户手动调用。它们与四个主入口、四个表达与写作技能都设置了 `disable-model-invocation: true` 和 `policy.allow_implicit_invocation: false`，由支持相应配置的客户端控制调用。
 
 按需使用 `setup-project-skills` 记录项目约定，其他技能可直接使用。
 
@@ -37,6 +37,17 @@
 Avoid unnecessary secondary labels and descriptions. Let the layout do the explaining.
 
 [AI slop 清单](skills/design-quality/references/design-quality.md) 保留连续编号的负面设计参考，结合真实渲染页面判断层级、排版破损、状态反馈与 AI slop 问题。
+
+## 表达与写作
+
+以下四项分别译自 pstack 原版，在 Codex 中可用对应的 `$技能名` 手动调用。
+
+| 你想做什么 | 技能 | 得到什么 |
+| --- | --- | --- |
+| 确认对方怎样理解需求 | [in-your-own-words](skills/in-your-own-words/SKILL.md) | 用自己的话复述用户的目标和要解决的问题 |
+| 把任务做得更深入 | [sharpen](skills/sharpen/SKILL.md) | 结合专业做法、一手材料、具体方法和验证依据改写的提示词 |
+| 找到专业术语 | [reframe](skills/reframe/SKILL.md) | 有真实来源的术语、相邻领域的用法，以及重新表述的需求 |
+| 去掉文字里的 AI 腔 | [unslop](skills/unslop/SKILL.md) | 按原版写作规则改过的文字，保留原意和预期语气 |
 
 ## 资料放在哪里
 

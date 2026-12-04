@@ -1,0 +1,6 @@
+interface:
+  display_name: "用自己的话复述"
+  short_description: "用自己的话复述你理解的用户目标，以及用户想要解决的问题"
+  default_prompt: "使用 $in-your-own-words，用你自己的话复述我的目标和我想解决的问题。"
+policy:
+  allow_implicit_invocation: false

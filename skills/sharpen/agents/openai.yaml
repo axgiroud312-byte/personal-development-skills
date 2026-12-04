@@ -1,0 +1,6 @@
+interface:
+  display_name: "深化任务并改写提示词"
+  short_description: "保持任务范围，补上专业做法、原始材料、具体方法和验证依据"
+  default_prompt: "使用 $sharpen，保持任务范围，把这项任务想得更深入，再改写我的提示词。"
+policy:
+  allow_implicit_invocation: false

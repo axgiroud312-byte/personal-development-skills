@@ -1,0 +1,6 @@
+interface:
+  display_name: "去掉文字里的 AI 腔"
+  short_description: "找出文字里的套话、空泛措辞和其他 AI 写作痕迹，保留原意和预期语气"
+  default_prompt: "使用 $unslop，去掉这段文字里的 AI 写作痕迹，保留原意和语气。"
+policy:
+  allow_implicit_invocation: false

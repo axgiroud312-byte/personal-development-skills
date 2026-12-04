@@ -22,3 +22,7 @@
 | `correct` | [重复错误的根因与验证](https://github.com/cursor/plugins/blob/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/pstack/skills/correct/SKILL.md) | [MIT 许可](skills/correct/LICENSE) |
 | `setup-project-skills` | [将用户操作关联到可复用的验收入口](https://github.com/cursor/plugins/blob/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/pstack/skills/create-verification-skill/SKILL.md) | [MIT 许可](skills/setup-project-skills/LICENSE) |
 | `run-tickets` | [验证其他使用方受到的影响](https://github.com/cursor/plugins/blob/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/pstack/skills/blast-radius/SKILL.md) | [MIT 许可](skills/run-tickets/LICENSE) |
+| `in-your-own-words` | [原版技能的中文翻译](https://github.com/cursor/plugins/blob/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/pstack/skills/in-your-own-words/SKILL.md) | [MIT 许可](skills/in-your-own-words/LICENSE) |
+| `sharpen` | [原版技能的中文翻译](https://github.com/cursor/plugins/blob/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/pstack/skills/sharpen/SKILL.md) | [MIT 许可](skills/sharpen/LICENSE) |
+| `reframe` | [原版技能的中文翻译](https://github.com/cursor/plugins/blob/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/pstack/skills/reframe/SKILL.md) | [MIT 许可](skills/reframe/LICENSE) |
+| `unslop` | [原版技能的中文翻译](https://github.com/cursor/plugins/blob/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/pstack/skills/unslop/SKILL.md) | [MIT 许可](skills/unslop/LICENSE) |

@@ -1,0 +1,6 @@
+interface:
+  display_name: "用专业术语重述需求"
+  short_description: "从用户的原始材料和相邻领域找出准确术语，用真实来源核实，再重写描述"
+  default_prompt: "使用 $reframe，教我用专业术语说清正在做的事，再用这些词改写我的描述。"
+policy:
+  allow_implicit_invocation: false

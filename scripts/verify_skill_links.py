@@ -6,10 +6,13 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED = {
-    "correct", "design-quality", "engineering-principles", "grill-me", "run-tickets",
-    "setup-project-skills", "to-spec", "to-tickets",
+    "correct", "design-quality", "engineering-principles", "grill-me", "in-your-own-words",
+    "reframe", "run-tickets", "setup-project-skills", "sharpen", "to-spec", "to-tickets", "unslop",
 }
-MANUAL = {"correct", "grill-me", "run-tickets", "setup-project-skills", "to-spec", "to-tickets"}
+MANUAL = {
+    "correct", "grill-me", "in-your-own-words", "reframe", "run-tickets",
+    "setup-project-skills", "sharpen", "to-spec", "to-tickets", "unslop",
+}
 
 
 def headings(source):
