@@ -1,9 +1,9 @@
 # 本目录的维护约定
 
-本仓库维护六个中文技能，职责与安装方式见 [README](README.md)。根据当前任务选用技能，保持说明简洁，让 Agent 对用户意图和实际成果负责。
+本仓库维护八个中文技能，职责与安装方式见 [README](README.md)。根据当前任务选用技能，保持说明简洁，让 Agent 对用户意图和实际成果负责。
 
 - 第一性原理大于一切，遇到问题先查根源。能从代码和项目材料查清的事实主动调查，涉及用户意图与重要取舍时带着发现和建议讨论。
-- 四个主入口 `grill-me`、`to-spec`、`to-tickets`、`run-tickets` 均由用户手动调用和衔接。`setup-project-skills` 也保留手动入口，`design-quality` 维持现有触发方式。一次调用内已获授权的工作连续完成。
+- 四个主入口 `grill-me`、`to-spec`、`to-tickets`、`run-tickets` 均由用户手动调用和衔接。`setup-project-skills` 和 `correct` 也由用户手动调用。`design-quality` 与 `engineering-principles` 按任务选用。一次调用内已获授权的工作连续完成。
 - `grill-me` 优先讨论影响体验或范围的选择，能靠最小实验观测的事实不拿来问人，给出建议和理由。需求和预期已清楚时直接开发。有会改变结果的取舍，才用 `to-spec` 补一份短规格，系统级红线同步记入共享入口，已有依据就原位引用。
 - `to-tickets` 只因实际依赖、交接或长里程碑拆工单；`run-tickets` 按依赖顺序执行工单，下一张票与返修默认在新会话冷启动接续，凭真实运行证据推进，仅触及高危红线或明确要求时启动只读对抗复核。
 - 项目资料沿用现有权威来源；新 Spec 优先使用已配置的任务系统，否则用 `docs/specs/<slug>.md`。开发 Issue 优先使用远程入口，否则用 `docs/issues/<feature>/<NN>-<slug>.md`，一票一文件。正文在一处维护，其他位置引用；开发进展归 Issue。

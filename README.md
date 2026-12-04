@@ -1,6 +1,6 @@
 # 中文开发技能
 
-这套技能帮助你推敲想法、记录决定、拆解并按新会话执行工单，以及把关界面质量。你决定目标和重要取舍，Agent 主动调查与实测事实，在确定的范围内自主处理工程细节。
+这套技能帮助你推敲想法、记录决定、拆解和执行工单，也能用来做工程取舍、评审界面和防止错误复发。你决定目标和重要取舍，Agent 主动调查与实测事实，在确定的范围内自主处理工程细节。
 
 ## 四个主入口
 
@@ -17,14 +17,18 @@
 - “失败后点重放时，流程可能已经更新了。” 若用哪一版仍需选择，用 `grill-me` 讨论；确定后，`to-spec` 把决定补在原需求旁。
 - “执行器这周交付，下周另一位同事接定时调度。” 用 `to-tickets` 写清调度方依赖的运行入口，工单引用已有验收场景。
 
-## 设计与项目辅助
+## 工程、设计与项目辅助
 
 | 你想做什么 | 技能 | 得到什么 |
 | --- | --- | --- |
 | 判断界面效果 | [design-quality](skills/design-quality/SKILL.md) | 用布局表达信息，结合实际页面判断 AI slop |
+| 共享数据、调整设计或替换旧逻辑 | [engineering-principles](skills/engineering-principles/SKILL.md) | 按当前改动选用工程原则，确定数据归属、设计取舍或迁移顺序 |
+| 处理反复出现的错误 | [correct](skills/correct/SKILL.md) | 查明共同根因，用能抓住旧错的检查验证修正 |
 | 让项目找到工作依据 | [setup-project-skills](skills/setup-project-skills/SKILL.md) | 项目 `AGENTS.md` 里的启动与验证（含无运行证据不汇报）、资料位置、系统红线和项目例外 |
 
-`setup-project-skills` 也保留手动调用；`design-quality` 延续现有触发方式。共五个手动入口使用 `disable-model-invocation: true` 和 `policy.allow_implicit_invocation: false`，客户端支持时由客户端控制调用。
+`engineering-principles` 与 `design-quality` 可按任务自动选用。三条工程原则集中在一份技能正文，任务匹配时才读取。项目需要提示入口时，在 `AGENTS.md` 中写一行即可。
+
+`$correct` 和 `$setup-project-skills` 由用户手动调用。连同四个主入口，六个手动技能都设置了 `disable-model-invocation: true` 和 `policy.allow_implicit_invocation: false`，由支持相应配置的客户端控制调用。
 
 按需使用 `setup-project-skills` 记录项目约定，其他技能可直接使用。
 
@@ -82,4 +86,4 @@ npx skills@latest remove grilling implement implement-spec implement-pr design-u
 
 仓库维护按 [AGENTS.md](AGENTS.md) 执行，结构检查使用 `python -X utf8 -B scripts/verify_skill_links.py`；真实使用效果在实际任务中观察。
 
-前三个主入口参考 [Matt Pocock 的 Skills](https://github.com/mattpocock/skills) 并按个人工作方式调整，来源与许可见 [第三方说明](THIRD_PARTY_NOTICES.md)。
+前三个主入口参考 [Matt Pocock 的 Skills](https://github.com/mattpocock/skills)。工程原则、重复错误修正和部分验收做法参考 Lauren Tan 的 pstack，来源与许可见 [第三方说明](THIRD_PARTY_NOTICES.md)。
