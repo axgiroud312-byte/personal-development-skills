@@ -1,4 +1,4 @@
 interface:
   display_name: "想清楚代码怎么改"
-  short_description: "看看不同做法会影响哪些功能、旧数据和以后的修改，帮你权衡利弊"
-  default_prompt: "用 $engineering-principles 结合当前项目说明不同做法会有什么影响，推荐一个合适的做法并告诉我理由。"
+  short_description: "理清共享状态由谁维护，比较不同改法对现有功能、旧数据和后续维护的影响"
+  default_prompt: "用 $engineering-principles 结合我的项目说明不同改法的得失，推荐合适的做法和验证办法。"
