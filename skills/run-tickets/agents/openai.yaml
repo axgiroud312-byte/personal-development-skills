@@ -1,6 +1,6 @@
 interface:
   display_name: "按工单把事情做完"
-  short_description: "逐项完成工单并实际验证，让你知道现在能做什么、还缺什么"
-  default_prompt: "用 $run-tickets 按依赖把这些工单做完并验证，再对照我原来的需求告诉我实际做到了什么。"
+  short_description: "按依赖实现并实测每张工单，告诉你已完成什么、还卡在哪里"
+  default_prompt: "用 $run-tickets 把这些工单按依赖做完并回写结果，遇到阻塞就继续可独立完成的票。"
 policy:
   allow_implicit_invocation: false
