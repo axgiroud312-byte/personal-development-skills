@@ -1,6 +1,6 @@
 interface:
   display_name: "帮我改写提示词"
-  short_description: "把你的原话想深一层，补上行家会考虑的细节，写成能直接用的提示词"
-  default_prompt: "用 $sharpen 帮我想想这件事还有什么值得考虑的，保留我的原意，写成一段可以直接用的提示词。"
+  short_description: "把原话写成可直接使用的提示词，补上关键依据和可检验的完成条件"
+  default_prompt: "用 $sharpen 帮我把任务想深一层，保留原意、范围和输出格式，写成一段能直接用的提示词。"
 policy:
   allow_implicit_invocation: false
