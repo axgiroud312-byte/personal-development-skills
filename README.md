@@ -35,7 +35,7 @@
 
 | 你想做什么 | 技能 | 得到什么 |
 | --- | --- | --- |
-| 看懂和改善界面设计 | [design-quality](skills/design-quality/SKILL.md) | 指出哪些细节影响观感和使用，怎样更接近你想要的效果 |
+| 了解前端界面中必须避免的设计 | [design-quality](skills/design-quality/SKILL.md) | 避免层层套框、主次不分、文案重复和操作不便等常见设计问题 |
 | 想清楚代码怎么改 | [engineering-principles](skills/engineering-principles/SKILL.md) | 了解不同做法会怎样影响现有功能、旧数据和后续修改 |
 | 处理反复出现的错误 | [correct](skills/correct/SKILL.md) | 查明共同根因，用能抓住旧错的检查验证修正 |
 | 写清项目怎么上手 | [setup-project-skills](skills/setup-project-skills/SKILL.md) | 在项目 `AGENTS.md` 里记下怎么运行、怎么检查结果、资料在哪和哪些约定要遵守 |
@@ -45,8 +45,6 @@
 `$correct` 和 `$setup-project-skills` 由用户手动调用。它们与四个主入口、四个表达与写作技能都设置了 `disable-model-invocation: true` 和 `policy.allow_implicit_invocation: false`，由支持相应配置的客户端控制调用。
 
 按需使用 `setup-project-skills` 记录项目约定，其他技能可直接使用。
-
-[常见设计问题清单](skills/design-quality/references/design-quality.md) 收录 32 种表现，结合实际画面判断布局是否清楚、文字能否读全、操作结果有没有说准。
 
 ## 表达与写作
 
