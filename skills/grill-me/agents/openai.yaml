@@ -1,6 +1,6 @@
 interface:
-  display_name: "把想法问透"
-  short_description: "先查项目能回答的事实，每轮优先讨论最影响体验或范围的选择，并给出推荐"
-  default_prompt: "使用 $grill-me，先查清事实，从最影响我这项计划的选择开始问，并给出推荐和理由。"
+  display_name: "把想法聊清楚"
+  short_description: "从一句模糊的想法聊起，帮你发现自己在意什么，想清楚还有哪些选择"
+  default_prompt: "用 $grill-me 跟我聊聊这个想法，帮我想清楚自己在意什么、还有哪些可能，最后一起把它说清楚。"
 policy:
   allow_implicit_invocation: false

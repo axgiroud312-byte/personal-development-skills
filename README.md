@@ -1,30 +1,44 @@
 # 中文开发技能
 
-这套技能帮助你推敲想法、记录决定、拆解和执行工单，也能用来做工程取舍、评审界面和防止错误复发。你决定目标和重要取舍，Agent 主动调查与实测事实，在确定的范围内自主处理工程细节。
+有个想法，哪怕只说得出“这里差了点感觉”，也能开始聊。这些技能可以帮你弄清自己在意什么，找到合适的说法，把想法讲给别人听。需要动手时，也可以把谈好的需求做出来，再一起看结果。
+
+## 从你现在想说的那句话开始
+
+假设你说“我想把生活记下来，可相册和日记都差点意思”。看你接下来想弄清什么，任选一个入口就好。
+
+| 你可以这样说 | 它会怎样帮你 |
+| --- | --- |
+| `$grill-me` 我自己也没想好，陪我聊聊。 | 从“最近一次觉得差点意思，是什么时候？”聊起，找出你真正想留住的东西。 |
+| `$in-your-own-words` 你听懂我的意思了吗？ | 假如你说起一次聚餐，它会试着复述“你想留住的，可能是让大家笑了半天的那句话”。你能直接指出哪里听偏了。 |
+| `$reframe` 这种想法有没有更准确的说法？ | 帮你找合适的词，解释相近说法的差别，示范怎样讲给别人听。 |
+| `$sharpen` 我想让 AI 帮我出主意，这段话怎么说更好？ | 结合你在意的细节写成能直接用的提示词，保留还想探索的空间。 |
+| `$to-spec` 我想好了，就在照片旁记一句话。帮我写清楚。 | 写成能核对的例子，比如“下个月再翻到这张合照，我还能看到当时记下的那句玩笑”。 |
+
+这些例子也可以换成一次学习经历、一张海报或一个开发计划。想让平时的对话也沿用这种习惯，可以选用[全局指令](templates/global-instructions.md)。
 
 ## 四个主入口
 
 | 你想做什么 | 技能 | 得到什么 |
 | --- | --- | --- |
-| 推敲想法和关键选择 | [grill-me](skills/grill-me/SKILL.md) | 先测可观测事实，再按决策依赖分轮追问产品取舍并给出建议 |
-| 记录会改变结果的取舍 | [to-spec](skills/to-spec/SKILL.md) | 短规格，只补原需求缺的决定和能区分方案的例子 |
-| 为实际依赖或交接拆工单 | [to-tickets](skills/to-tickets/SKILL.md) | 接手者知道由谁交付什么、改动边界与验收场景 |
-| 按工单冷启动执行 | [run-tickets](skills/run-tickets/SKILL.md) | 按依赖逐票推进，下一票与返修默认开新会话，凭运行证据验收 |
+| 把想法聊清楚 | [grill-me](skills/grill-me/SKILL.md) | 从经历或方案聊起，发现自己在意的事，比较选择，整理成自己的话 |
+| 把想法写成需求 | [to-spec](skills/to-spec/SKILL.md) | 简短的需求说明和能看出做得对不对的例子 |
+| 把需求拆成任务 | [to-tickets](skills/to-tickets/SKILL.md) | 说清每一步的成果、谁能接着做、怎样检查结果 |
+| 按工单把事情做完 | [run-tickets](skills/run-tickets/SKILL.md) | 实现并验证每项需求，记录实测结果。下一张工单与返修默认开新会话 |
 
-四个入口按需手动调用。需求和预期都清楚时，直接开发；已有拆好的多张工单时，用 `run-tickets` 按序推进。一次调用内已授权的工作连续完成。
+四个入口按需手动调用。需求和预期都清楚时，可以直接开发。已有工单时，可以直接用 `run-tickets`。
 
 - “设置保存后重开就丢了，修一下。” 在当前目录复现、修复，再重开确认。
-- “失败后点重放时，流程可能已经更新了。” 若用哪一版仍需选择，用 `grill-me` 讨论；确定后，`to-spec` 把决定补在原需求旁。
+- “失败后点重放时，流程可能已经更新了。” 可以用 `grill-me` 讨论该用哪一版，确定后用 `to-spec` 把决定补到原需求里。
 - “执行器这周交付，下周另一位同事接定时调度。” 用 `to-tickets` 写清调度方依赖的运行入口，工单引用已有验收场景。
 
 ## 工程、设计与项目辅助
 
 | 你想做什么 | 技能 | 得到什么 |
 | --- | --- | --- |
-| 判断界面效果 | [design-quality](skills/design-quality/SKILL.md) | 用布局表达信息，结合实际页面判断 AI slop |
-| 共享数据、调整设计或替换旧逻辑 | [engineering-principles](skills/engineering-principles/SKILL.md) | 按当前改动选用工程原则，确定数据归属、设计取舍或迁移顺序 |
+| 看懂和改善界面设计 | [design-quality](skills/design-quality/SKILL.md) | 指出哪些细节影响观感和使用，怎样更接近你想要的效果 |
+| 想清楚代码怎么改 | [engineering-principles](skills/engineering-principles/SKILL.md) | 了解不同做法会怎样影响现有功能、旧数据和后续修改 |
 | 处理反复出现的错误 | [correct](skills/correct/SKILL.md) | 查明共同根因，用能抓住旧错的检查验证修正 |
-| 让项目找到工作依据 | [setup-project-skills](skills/setup-project-skills/SKILL.md) | 项目 `AGENTS.md` 里的启动与验证（含无运行证据不汇报）、资料位置、系统红线和项目例外 |
+| 写清项目怎么上手 | [setup-project-skills](skills/setup-project-skills/SKILL.md) | 在项目 `AGENTS.md` 里记下怎么运行、怎么检查结果、资料在哪和哪些约定要遵守 |
 
 `engineering-principles` 与 `design-quality` 可按任务自动选用。三条工程原则集中在一份技能正文，任务匹配时才读取。项目需要提示入口时，在 `AGENTS.md` 中写一行即可。
 
@@ -32,15 +46,11 @@
 
 按需使用 `setup-project-skills` 记录项目约定，其他技能可直接使用。
 
-设计让布局、分组、对齐与视觉层级清楚表达信息和操作，把文字留给必要内容：
-
-Avoid unnecessary secondary labels and descriptions. Let the layout do the explaining.
-
-[AI slop 清单](skills/design-quality/references/design-quality.md) 保留连续编号的负面设计参考，结合真实渲染页面判断层级、排版破损、状态反馈与 AI slop 问题。
+[常见设计问题清单](skills/design-quality/references/design-quality.md) 收录 32 种表现，结合实际画面判断布局是否清楚、文字能否读全、操作结果有没有说准。
 
 ## 表达与写作
 
-以下四项分别译自 pstack 原版，在 Codex 中可用对应的 `$技能名` 手动调用。
+以下四项在 pstack 中文翻译基础上改编。在 Codex 中用对应的 `$技能名` 手动调用。
 
 | 你想做什么 | 技能 | 得到什么 |
 | --- | --- | --- |

@@ -1,6 +1,6 @@
 interface:
-  display_name: "防止同类错误重犯"
-  short_description: "追查反复出现的错误，让共同实现、类型或回归检查挡住下次复发"
-  default_prompt: "使用 $correct，查明这个问题反复出现的原因，并验证修正能挡住同类错误。"
+  display_name: "解决反复出现的问题"
+  short_description: "找出问题为什么总是出现，用同一个例子验证改动前后的实际效果"
+  default_prompt: "用 $correct 查查这个问题为什么总出现，从原因入手修好，再让我看看同样的操作现在会怎样。"
 policy:
   allow_implicit_invocation: false
