@@ -1,4 +1,4 @@
 interface:
   display_name: "前端设计反例"
-  short_description: "列出前端界面中必须避免的设计，如层层套框、主次不分和重复说明"
+  short_description: "列出前端界面中必须避免的设计，如分区模糊、层层套框、主次不分和重复说明"
   default_prompt: "设计界面时，避开 $design-quality 里列出的不良设计。"

@@ -35,7 +35,7 @@
 
 | 你想做什么 | 技能 | 得到什么 |
 | --- | --- | --- |
-| 了解前端界面中必须避免的设计 | [design-quality](skills/design-quality/SKILL.md) | 避免层层套框、主次不分、文案重复和操作不便等常见设计问题 |
+| 了解前端界面中必须避免的设计 | [design-quality](skills/design-quality/SKILL.md) | 避免分区模糊、层层套框、主次不分、文案重复和操作不便等常见设计问题 |
 | 想清楚代码怎么改 | [engineering-principles](skills/engineering-principles/SKILL.md) | 了解不同做法会怎样影响现有功能、旧数据和后续修改 |
 | 处理反复出现的错误 | [correct](skills/correct/SKILL.md) | 查明共同根因，用能抓住旧错的检查验证修正 |
 | 写清项目怎么上手 | [setup-project-skills](skills/setup-project-skills/SKILL.md) | 在项目 `AGENTS.md` 里记下怎么运行、怎么检查结果、资料在哪和哪些约定要遵守 |
