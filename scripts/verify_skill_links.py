@@ -7,12 +7,15 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED = {
     "correct", "design-quality", "engineering-principles", "grill-me", "in-your-own-words",
-    "issue", "pr", "reframe", "run-tickets", "setup-project-skills", "sharpen", "to-spec", "to-tickets", "unslop",
+    "issue", "pr", "reframe", "setup-project-skills", "sharpen", "to-spec",
 }
 MANUAL = {
-    "correct", "grill-me", "in-your-own-words", "issue", "pr", "reframe", "run-tickets",
-    "setup-project-skills", "sharpen", "to-spec", "to-tickets", "unslop",
+    "correct", "grill-me", "in-your-own-words", "issue", "pr", "reframe",
+    "setup-project-skills", "sharpen", "to-spec",
 }
+# Codex reads the manual policy in agents/openai.yaml for all manual skills.
+# These two skills additionally carry the cross-client frontmatter flag.
+MANUAL_FRONTMATTER = {"issue", "pr"}
 
 
 def headings(source):
@@ -43,7 +46,7 @@ def run():
         assert re.search(fr"^name: {re.escape(name)}$", meta, re.M), f"{name}: incorrect name"
         assert re.search(r"^description: \S.+", meta, re.M), f"{name}: missing description"
         disabled = re.findall(r"^disable-model-invocation:\s*(\S+)\s*$", meta, re.M)
-        assert disabled == (["true"] if name in MANUAL else []), f"{name}: incorrect manual trigger"
+        assert disabled == (["true"] if name in MANUAL_FRONTMATTER else []), f"{name}: incorrect manual trigger"
         ui = skills / name / "agents" / "openai.yaml"
         assert ui.exists(), f"{name}: missing UI metadata"
         metadata = ui.read_text(encoding="utf-8")

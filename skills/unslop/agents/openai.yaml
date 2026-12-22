@@ -1,6 +1,0 @@
-interface:
-  display_name: "去掉文字里的 AI 腔"
-  short_description: "删掉空话和生硬的表达，保留你的口吻，让读的人更容易明白原意"
-  default_prompt: "用 $unslop 把这段话改得自然好懂，保留我本来的意思和说话方式。"
-policy:
-  allow_implicit_invocation: false

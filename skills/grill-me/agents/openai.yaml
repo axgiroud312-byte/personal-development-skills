@@ -1,6 +1,6 @@
 interface:
-  display_name: "把想法聊清楚"
-  short_description: "从一句模糊的想法聊起，帮你发现自己在意什么，想清楚还有哪些选择"
-  default_prompt: "用 $grill-me 跟我聊聊这个想法，帮我想清楚自己在意什么、还有哪些可能，最后一起把它说清楚。"
+  display_name: "陪我把想法聊清楚"
+  short_description: "从我的具体经历聊起，一次问清一个关键问题，帮我看清选择和取舍"
+  default_prompt: "用 $grill-me 顺着我的想法聊，帮我弄清自己在意什么、有哪些选择，最后用我的话说一遍。"
 policy:
   allow_implicit_invocation: false

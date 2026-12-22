@@ -1,6 +1,0 @@
-interface:
-  display_name: "把需求拆成任务"
-  short_description: "看哪些事值得分开做，讲清每一步能得到什么、谁可以接着做"
-  default_prompt: "用 $to-tickets 帮我理清这件事怎么分、谁先做、每一步怎么判断做完了，按需要整理成工单。"
-policy:
-  allow_implicit_invocation: false
