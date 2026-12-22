@@ -1,6 +1,0 @@
-interface:
-  display_name: "开发、提交并交付 PR"
-  short_description: "按授权范围完成开发、验证、提交和审查，跟进 PR 到指定的交付状态"
-  default_prompt: "使用 $pr 接手当前工作，按已确定的方案完成开发、验证和提交，创建或跟进 PR。先用几句话说明改动原因和实际效果，再写明验证结果与风险。按我指定的交付范围推进，获得合并授权后完成合并并核实目标分支。"
-policy:
-  allow_implicit_invocation: false

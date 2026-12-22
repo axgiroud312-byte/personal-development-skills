@@ -7,15 +7,15 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED = {
     "correct", "design-quality", "engineering-principles", "grill-me", "in-your-own-words",
-    "issue", "pr", "reframe", "setup-project-skills", "sharpen", "to-spec",
+    "issue", "reframe", "setup-project-skills", "sharpen", "to-spec",
 }
 MANUAL = {
-    "correct", "grill-me", "in-your-own-words", "issue", "pr", "reframe",
+    "correct", "grill-me", "in-your-own-words", "issue", "reframe",
     "setup-project-skills", "sharpen", "to-spec",
 }
 # Codex reads the manual policy in agents/openai.yaml for all manual skills.
-# These two skills additionally carry the cross-client frontmatter flag.
-MANUAL_FRONTMATTER = {"issue", "pr"}
+# This skill additionally carries the cross-client frontmatter flag.
+MANUAL_FRONTMATTER = {"issue"}
 
 
 def headings(source):
