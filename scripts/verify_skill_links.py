@@ -7,10 +7,10 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED = {
     "correct", "design-quality", "engineering-principles", "grill-me", "in-your-own-words",
-    "reframe", "run-tickets", "setup-project-skills", "sharpen", "to-spec", "to-tickets", "unslop",
+    "issue", "pr", "reframe", "run-tickets", "setup-project-skills", "sharpen", "to-spec", "to-tickets", "unslop",
 }
 MANUAL = {
-    "correct", "grill-me", "in-your-own-words", "reframe", "run-tickets",
+    "correct", "grill-me", "in-your-own-words", "issue", "pr", "reframe", "run-tickets",
     "setup-project-skills", "sharpen", "to-spec", "to-tickets", "unslop",
 }
 

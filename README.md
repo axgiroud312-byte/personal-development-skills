@@ -31,6 +31,15 @@
 - “失败后点重放时，流程可能已经更新了。” 可以用 `grill-me` 讨论该用哪一版，确定后用 `to-spec` 把决定补到原需求里。
 - “执行器这周交付，下周另一位同事接定时调度。” 用 `to-tickets` 写清调度方依赖的运行入口，工单引用已有验收场景。
 
+## 工单与 PR
+
+这两个技能都由你手动调用。可以单独使用，也可以把工单号交给 `$pr` 接着做。
+
+| 你可以这样说 | 技能 | 得到什么 |
+| --- | --- | --- |
+| `$issue` 照片备注保存后重开就丢了，帮我记一张工单。 | [issue](skills/issue/SKILL.md) | 先用几句话说清遇到了什么问题、为什么要改和预期效果，再列执行步骤和验收标准。一个完整功能、需求或独立缺陷默认一张工单。 |
+| `$pr` 修复这张工单，提交并创建 PR，等我审查。 | [pr](skills/pr/SKILL.md) | 实际开发、验证和提交，写清改动、证据和风险。明确授权合并时，继续跟进检查和审查意见，合并后核实目标分支。 |
+
 ## 工程、设计与项目辅助
 
 | 你想做什么 | 技能 | 得到什么 |
@@ -42,7 +51,7 @@
 
 `engineering-principles` 与 `design-quality` 可按任务自动选用。三条工程原则集中在一份技能正文，任务匹配时才读取。项目需要提示入口时，在 `AGENTS.md` 中写一行即可。
 
-`$correct` 和 `$setup-project-skills` 由用户手动调用。它们与四个主入口、四个表达与写作技能都设置了 `disable-model-invocation: true` 和 `policy.allow_implicit_invocation: false`，由支持相应配置的客户端控制调用。
+`$correct` 和 `$setup-project-skills` 由用户手动调用。它们与四个主入口、工单与 PR、四个表达与写作技能都设置了 `disable-model-invocation: true` 和 `policy.allow_implicit_invocation: false`，由支持相应配置的客户端控制调用。
 
 按需使用 `setup-project-skills` 记录项目约定，其他技能可直接使用。
 
@@ -91,6 +100,12 @@ npx skills@latest add axgiroud312-byte/personal-development-skills --skill '*' -
 
 ```sh
 npx skills@latest add axgiroud312-byte/personal-development-skills --skill to-spec --agent codex -g
+```
+
+以下命令只安装工单与 PR 两个入口。
+
+```sh
+npx skills@latest add axgiroud312-byte/personal-development-skills --skill issue pr --agent codex -g
 ```
 
 重新运行可更新同一范围；去掉 `-g` 则安装到当前项目。更新前整合安装副本里的自定义修改。其他客户端按实际支持的 Agent 名称调整参数，安装时保留技能自身的参考文件和显示配置。
