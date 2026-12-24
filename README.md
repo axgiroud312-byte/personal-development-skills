@@ -29,7 +29,7 @@
 
 | 技能 | 你可以这样说 |
 | --- | --- |
-| [reframe](skills/reframe/SKILL.md) | `$reframe` 我说的“这几张图看着像一套”，设计师通常会怎么表达？用我的例子解释，附上出处。 |
+| [reframe](skills/reframe/SKILL.md) | `$reframe` 我想让界面有层次，又不喜欢大框套小框。设计师会怎么说？有哪些常见布局？你推荐哪种，为什么？ |
 | [sharpen](skills/sharpen/SKILL.md) | `$sharpen` 保留我的目标和语气，补上关键细节，直接给我能复制的提示词。 |
 
 ## 安装与更新

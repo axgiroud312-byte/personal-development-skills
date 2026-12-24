@@ -1,6 +1,6 @@
 interface:
-  display_name: "帮我找到贴切的说法"
-  short_description: "用我的例子解释贴切的专业术语，核实出处，帮我把原意说清楚"
-  default_prompt: "用 $reframe 找到贴切的专业说法，用我的例子解释并附上出处，再帮我改写原话。"
+  display_name: "帮我像内行一样理解和表达需求"
+  short_description: "讲清专业概念，介绍我可能不知道的成熟做法，质疑方案并给出建议，帮我准确表达需求"
+  default_prompt: "用 $reframe 帮我梳理需求，解释相关概念，比较业内成熟做法。请质疑我的方案，说明你推荐什么、为什么，最后帮我把需求说准确。"
 policy:
   allow_implicit_invocation: false
