@@ -1,6 +1,6 @@
 interface:
   display_name: "帮我找到贴切的说法"
-  short_description: "从我的例子找到对应的专业术语，对照原始资料解释含义，再示范怎么表达"
-  default_prompt: "用 $reframe 帮我找到这件事的专业说法，用我的例子解释，核实出处，再帮我重写原话。"
+  short_description: "用我的例子解释贴切的专业术语，核实出处，帮我把原意说清楚"
+  default_prompt: "用 $reframe 找到贴切的专业说法，用我的例子解释并附上出处，再帮我改写原话。"
 policy:
   allow_implicit_invocation: false

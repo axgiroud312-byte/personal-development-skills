@@ -1,6 +1,6 @@
 interface:
-  display_name: "把谈好的事写成需求"
-  short_description: "整理我们已经做出的决定，用具体场景讲清做成什么样才符合我的预期"
-  default_prompt: "使用 $to-spec 将我们讨论并确定的想法和方案整理成可直接执行的规格，在定稿前完成必要的探索和规划，明确目标、具体工作和对应的验收标准。"
+  display_name: "把谈好的方案写成规格"
+  short_description: "保留已定方案和关键约束，让接手的人知道要做什么、怎样验收"
+  default_prompt: "用 $to-spec 把谈好的方案整理成开发规格，用具体场景写清要做什么、怎样验收。"
 policy:
   allow_implicit_invocation: false

@@ -18,6 +18,5 @@
 | 本仓库技能 | 参考内容 | 随技能分发的许可 |
 | --- | --- | --- |
 | `setup-project-skills` | [早期版本参考的项目验收指引](https://github.com/cursor/plugins/blob/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/pstack/skills/create-verification-skill/SKILL.md) | [MIT 许可](skills/setup-project-skills/LICENSE) |
-| `in-your-own-words` | [中文翻译与改编](https://github.com/cursor/plugins/blob/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/pstack/skills/in-your-own-words/SKILL.md) | [MIT 许可](skills/in-your-own-words/LICENSE) |
 | `sharpen` | [中文翻译与改编](https://github.com/cursor/plugins/blob/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/pstack/skills/sharpen/SKILL.md) | [MIT 许可](skills/sharpen/LICENSE) |
 | `reframe` | [中文翻译与改编](https://github.com/cursor/plugins/blob/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/pstack/skills/reframe/SKILL.md) | [MIT 许可](skills/reframe/LICENSE) |

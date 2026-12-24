@@ -1,6 +1,0 @@
-interface:
-  display_name: "说说你听懂了什么"
-  short_description: "用你自己的话复述我的目标和在意的细节，把你的猜想单独说清楚"
-  default_prompt: "用 $in-your-own-words 说说你理解的目标、我在意的细节和做成后的变化，哪些地方是你的猜想？"
-policy:
-  allow_implicit_invocation: false

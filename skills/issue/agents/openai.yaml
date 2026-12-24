@@ -1,6 +1,6 @@
 interface:
   display_name: "把需求整理成工单"
-  short_description: "用几句话讲清要解决的问题，按完整需求组织工单，写清执行步骤和验收标准"
-  default_prompt: "使用 $issue 按照我的要求整理和管理工单。每个完整功能、需求或独立 Bug 默认写成一张工单，开头先用几句话讲清要做什么、为什么做和预期变化，再写具体工作和验收标准。"
+  short_description: "按完整需求组织工单，用白话讲清预期变化、验收标准和实际进度"
+  default_prompt: "用 $issue 整理这项需求，默认一项完整需求一张工单，写清为什么改、改完有什么变化、怎样验收。"
 policy:
   allow_implicit_invocation: false
