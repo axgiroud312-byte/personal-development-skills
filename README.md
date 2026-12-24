@@ -1,8 +1,8 @@
 # 中文开发技能
 
-这 10 个技能帮你把想法聊清楚、写成能执行的规格，再按需要整理和管理工单。每个技能都能单独使用。已经知道要改什么时，可以直接从对应的任务开始。
+这 8 个技能帮你把想法聊清楚、写成能执行的规格，再按需要整理和管理工单。每个技能都能单独使用。已经知道要改什么时，可以直接从对应的任务开始。
 
-在 Codex 中，**8 个技能需要手动点名**，输入 `$` 加技能名即可使用。`engineering-principles` 和 `design-quality` 可以按任务自动选用，也可以手动调用。
+在 Codex 中，**7 个技能需要手动点名**，输入 `$` 加技能名即可使用。`design-quality` 可以按任务自动选用，也可以手动调用。
 
 ## 三个主入口
 
@@ -18,14 +18,12 @@
 
 **一项完整需求默认一张工单。** 修复照片备注丢失时，界面、存储和回归测试可以写在同一张工单里。大范围更新或重构需要拆分时，每张工单都要说清自己的作用、交付结果和前置条件。
 
-## 工程、设计与项目辅助
+## 界面设计与项目偏好
 
 | 技能 | 什么时候用 | 调用方式 |
 | --- | --- | --- |
-| [engineering-principles](skills/engineering-principles/SKILL.md) | 多个地方在改同一份数据，想理清谁负责保存、新旧实现如何交接、旧数据如何兼容。 | 按任务选用 |
-| [design-quality](skills/design-quality/SKILL.md) | 设计或检查界面，避免主次不清、层层套框、重复说明和窄屏下无法操作。 | 按任务选用 |
-| [correct](skills/correct/SKILL.md) | 同类问题反复出现，找出共同根因，用原来的操作对照修复前后的结果。 | `$correct` |
-| [setup-project-skills](skills/setup-project-skills/SKILL.md) | 核实项目怎么运行、怎么验证，把资料位置和协作约定写进项目的 `AGENTS.md`。 | `$setup-project-skills` |
+| [design-quality](skills/design-quality/SKILL.md) | 设计、实现或评审前端界面时，结合产品定位和使用场景打磨视觉表现与用户体验。 | 按任务选用 |
+| [setup-project-skills](skills/setup-project-skills/SKILL.md) | 把长期开发偏好写进 `AGENTS.md`。项目有前端时，在 `design/design.md` 简述当前布局、风格和交互。 | `$setup-project-skills` |
 
 ## 表达与写作
 
@@ -55,7 +53,7 @@ npx skills@latest add axgiroud312-byte/personal-development-skills --skill to-sp
 
 - **规格** 沿用项目现有的规格目录或任务系统。没有约定时可以使用 `docs/specs/<feature>.md`。
 - **工单** 优先使用项目已有的任务系统。使用本地文件时可以按 `docs/issues/<feature>/<NN>-<slug>.md` 保存，一张工单一个文件。正文维护一份，关联位置引用它。
-- **协作偏好** 可以选用[全局指令模板](templates/global-instructions.md)。项目各自的启动方式、验证入口和特殊约定写在项目的 `AGENTS.md`。
+- **协作偏好** 可以选用[全局指令模板](templates/global-instructions.md)。项目里的 `AGENTS.md` 记录你希望 AI 怎样配合开发。涉及界面改动时，先参照 `design/design.md` 了解现有界面。
 
 ## 维护与来源
 

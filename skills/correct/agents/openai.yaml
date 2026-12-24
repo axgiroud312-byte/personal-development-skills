@@ -1,6 +1,0 @@
-interface:
-  display_name: "解决反复出现的问题"
-  short_description: "从我遇到的几次问题找出共同原因，用同一个例子对照修复前后的实际结果"
-  default_prompt: "用 $correct 查清这个问题为什么总出现，从根因处修好，再用我当时的操作验证结果。"
-policy:
-  allow_implicit_invocation: false

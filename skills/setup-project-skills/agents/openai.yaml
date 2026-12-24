@@ -1,6 +1,6 @@
 interface:
-  display_name: "写清项目怎么上手"
-  short_description: "核实项目怎么启动和验证，把资料位置、项目约定和常用技能入口写清楚"
-  default_prompt: "用 $setup-project-skills 整理这个项目的 AGENTS.md，让第一次接手的人知道从哪儿开始、怎么验证。"
+  display_name: "建立我的项目偏好"
+  short_description: "记录我希望 AI 怎样配合开发，简述项目当前的界面和交互"
+  default_prompt: "用 $setup-project-skills 整理这个项目的开发偏好和当前界面说明。"
 policy:
   allow_implicit_invocation: false

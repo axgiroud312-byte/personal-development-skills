@@ -1,4 +1,0 @@
-interface:
-  display_name: "想清楚代码怎么改"
-  short_description: "结合我正在用的功能，比较数据归属、旧数据兼容和后续修改的代价"
-  default_prompt: "用 $engineering-principles 结合我现在的使用场景，讲清几种改法各会影响什么，以及你推荐哪一种。"

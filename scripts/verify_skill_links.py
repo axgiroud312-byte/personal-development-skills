@@ -6,11 +6,11 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED = {
-    "correct", "design-quality", "engineering-principles", "grill-me", "in-your-own-words",
+    "design-quality", "grill-me", "in-your-own-words",
     "issue", "reframe", "setup-project-skills", "sharpen", "to-spec",
 }
 MANUAL = {
-    "correct", "grill-me", "in-your-own-words", "issue", "reframe",
+    "grill-me", "in-your-own-words", "issue", "reframe",
     "setup-project-skills", "sharpen", "to-spec",
 }
 # Codex reads the manual policy in agents/openai.yaml for all manual skills.
