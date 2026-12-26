@@ -22,8 +22,8 @@
 
 | 技能 | 什么时候用 | 调用方式 |
 | --- | --- | --- |
-| [design-quality](skills/design-quality/SKILL.md) | 设计、实现或评审前端界面时，结合产品定位和使用场景打磨视觉表现与用户体验。 | 按任务选用 |
-| [setup-project-skills](skills/setup-project-skills/SKILL.md) | 把长期开发偏好写进 `AGENTS.md`。项目有前端时，在 `design/design.md` 简述当前布局、风格和交互。 | `$setup-project-skills` |
+| [design-quality](skills/design-quality/SKILL.md) | 设计、实现或评审前端界面时，结合产品定位和使用场景打磨视觉与体验，改动界面后实际操作关键流程。 | 按任务选用 |
+| [setup-project-skills](skills/setup-project-skills/SKILL.md) | 更新 `AGENTS.md` 中的长期偏好、约束和验收标准，清理过时规则。项目有前端时，在 `design/design.md` 简述当前布局、风格和交互。 | `$setup-project-skills` |
 
 ## 表达与写作
 
@@ -52,7 +52,8 @@ npx skills@latest add axgiroud312-byte/personal-development-skills --skill to-sp
 
 - **规格** 沿用项目现有的规格目录或任务系统。没有约定时可以使用 `docs/specs/<feature>.md`。
 - **工单** 优先使用项目已有的任务系统。使用本地文件时可以按 `docs/issues/<feature>/<NN>-<slug>.md` 保存，一张工单一个文件。正文维护一份，关联位置引用它。
-- **协作偏好** 可以选用[全局指令模板](templates/global-instructions.md)。项目里的 `AGENTS.md` 记录你希望 AI 怎样配合开发。涉及界面改动时，先参照 `design/design.md` 了解现有界面。
+- **协作偏好** 可以选用[个人工作指令](templates/personal-AGENTS.md)或[讨论与表达偏好](templates/global-instructions.md)。项目里的 `AGENTS.md` 记录你希望 AI 怎样配合开发。涉及界面改动时，先参照 `design/design.md` 了解现有界面。
+- **项目指令示例** [Herdr 本地指引](templates/herdr-AGENTS.local.md)演示怎样按任务查阅长文档。[资源库指引](templates/resource-library-AGENTS.md)演示怎样约定自主操作范围与交付标准。
 
 ## 维护与来源
 
